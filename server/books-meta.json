@@ -1,0 +1,172 @@
+[
+  {
+    "id": "book_1776524636204_esadrgtqmx9",
+    "title": "Méditations métaphysiques (1)",
+    "author": "Auteur inconnu",
+    "coverColor": "linear-gradient(135deg, #3d1c3e, #8b4596)",
+    "addedAt": 1776524636216,
+    "size": 133012,
+    "hasCover": true,
+    "coverExt": ".jpg"
+  },
+  {
+    "id": "book_1776524622283_7ydb9ghbs3",
+    "title": "pg1727 images 3",
+    "author": "Auteur inconnu",
+    "coverColor": "linear-gradient(135deg, #3d1c3e, #8b4596)",
+    "addedAt": 1776524622307,
+    "size": 445844,
+    "hasCover": true,
+    "coverExt": ".jpg"
+  },
+  {
+    "id": "book_1776524528051_qnid4ia8yf",
+    "title": "Επιστολές (Πλάτων)/9",
+    "author": "Wikisource",
+    "coverColor": "linear-gradient(135deg, #1c2e4a, #2e6b8a)",
+    "addedAt": 1776524531176,
+    "size": 2088320,
+    "hasCover": true,
+    "coverExt": ".xhtml"
+  },
+  {
+    "id": "book_1776521258564_ux3ob9t4fh",
+    "title": "Phaedrus",
+    "author": "Plato",
+    "coverColor": "linear-gradient(135deg, #1e3a5f, #2d6a9f)",
+    "addedAt": 1776521259538,
+    "size": 139373,
+    "hasCover": true,
+    "coverExt": ".png"
+  },
+  {
+    "id": "book_1776521203331_dkhustjtm1",
+    "title": "Φαίδρος",
+    "author": "Πλάτων (Plato)",
+    "coverColor": "linear-gradient(135deg, #1c2e4a, #2e6b8a)",
+    "addedAt": 1776521207581,
+    "size": 2151704,
+    "hasCover": true,
+    "coverExt": ".xhtml"
+  },
+  {
+    "id": "book_1776520777011_7v47iowzmjp",
+    "title": "Sophist",
+    "author": "Plato",
+    "coverColor": "linear-gradient(135deg, #1a1a3a, #4a4aaa)",
+    "addedAt": 1776520781035,
+    "size": 151997,
+    "hasCover": true,
+    "coverExt": ".png"
+  },
+  {
+    "id": "book_1776520757400_t2gxpnlahbl",
+    "title": "Σοφιστής",
+    "author": "Πλάτων (Plato)",
+    "coverColor": "linear-gradient(135deg, #1c2e4a, #2e6b8a)",
+    "addedAt": 1776520760505,
+    "size": 2148475,
+    "hasCover": true,
+    "coverExt": ".xhtml"
+  },
+  {
+    "id": "book_1776520754439_6tm9nba9d9m",
+    "title": "Σοφιστής",
+    "author": "Πλάτων (Plato)",
+    "coverColor": "linear-gradient(135deg, #1c2e4a, #2e6b8a)",
+    "addedAt": 1776520760315,
+    "size": 2148475,
+    "hasCover": true,
+    "coverExt": ".xhtml"
+  },
+  {
+    "id": "book_1776520680615_8vauds8u1z3",
+    "title": "The Poetics of Aristotle",
+    "author": "Aristotle",
+    "coverColor": "linear-gradient(135deg, #1c3c1c, #3a7d44)",
+    "addedAt": 1776520683186,
+    "size": 103131,
+    "hasCover": true,
+    "coverExt": ".png"
+  },
+  {
+    "id": "book_1776520661134_j1g7214t7y",
+    "title": "Περί Ποιητικής",
+    "author": "Wikisource",
+    "coverColor": "linear-gradient(135deg, #3a1a2a, #9a3a6a)",
+    "addedAt": 1776520662850,
+    "size": 2120103,
+    "hasCover": true,
+    "coverExt": ".xhtml"
+  },
+  {
+    "id": "book_1776519312227_9za28jdvly6",
+    "title": "Πρωταγόρας",
+    "author": "Wikisource",
+    "coverColor": "linear-gradient(135deg, #1c2e4a, #2e6b8a)",
+    "addedAt": 1776519316815,
+    "size": 2147050,
+    "hasCover": true,
+    "coverExt": ".xhtml"
+  },
+  {
+    "id": "book_1776516250041_hus39zcsaxa",
+    "title": "The Republic",
+    "author": "Plato",
+    "coverColor": "linear-gradient(135deg, #4a1c1c, #9e3a3a)",
+    "addedAt": 1776516251426,
+    "size": 516694,
+    "hasCover": true,
+    "coverExt": ".png"
+  },
+  {
+    "id": "book_1776516207967_8vcifwyusrj",
+    "title": "Πολιτεία/Η",
+    "author": "Wikisource",
+    "coverColor": "linear-gradient(135deg, #1e3a5f, #2d6a9f)",
+    "addedAt": 1776516211431,
+    "size": 2117189,
+    "hasCover": true,
+    "coverExt": ".xhtml"
+  },
+  {
+    "id": "book_1776515886743_sp2kdp5cufm",
+    "title": "Οδύσσεια",
+    "author": "Ὅμηρος",
+    "coverColor": "linear-gradient(135deg, #3a2a0a, #8a6a2a)",
+    "addedAt": 1776515892274,
+    "size": 2523914,
+    "hasCover": true,
+    "coverExt": ".xhtml"
+  },
+  {
+    "id": "book_1776509995133_y5je999s7w8",
+    "title": "Νεοελληνική Φιλολογία/Ανδρέας Μουστοξύδης",
+    "author": "Wikisource",
+    "coverColor": "linear-gradient(135deg, #3a2a0a, #8a6a2a)",
+    "addedAt": 1776509999894,
+    "size": 2095408,
+    "hasCover": true,
+    "coverExt": ".xhtml"
+  },
+  {
+    "id": "book_1776508082482_xk1fjd8zg6d",
+    "title": "L'Iliade",
+    "author": "Homer",
+    "coverColor": "linear-gradient(135deg, #3a1a2a, #9a3a6a)",
+    "addedAt": 1776508083786,
+    "size": 360014,
+    "hasCover": true,
+    "coverExt": ".png"
+  },
+  {
+    "id": "book_1776507807603_3qj5vee77dk",
+    "title": "Ιλιάς",
+    "author": "Wikisource",
+    "coverColor": "linear-gradient(135deg, #3a2a0a, #8a6a2a)",
+    "addedAt": 1776507815609,
+    "size": 2652244,
+    "hasCover": true,
+    "coverExt": ".xhtml"
+  }
+]
